@@ -69,4 +69,10 @@ the downloader normally only saves a thumbnail for `Attachment` blocks. this fla
 ![demo](doc/demo.gif)
 
 ## credit
-this is a fork of [aredotna/download-arena-channel](https://github.com/aredotna/download-arena-channel) <3
+lineage of this tool:
+
+- original: [aredotna/download-arena-channel](https://github.com/aredotna/download-arena-channel) <3
+- forked & published to npm by [tg-z/arena-chan-dl](https://github.com/tg-z/arena-chan-dl)
+- this fork ([closestfriend/arena-chan-dl](https://github.com/closestfriend/arena-chan-dl)) adds: a `User-Agent` so downloads aren't empty, CommonJS-pinned deps so it runs on a fresh install, and the `--manifest` / `--attachments` flags
+
+released under the [MIT license](LICENSE).
